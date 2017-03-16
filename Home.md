@@ -112,3 +112,6 @@ By default all the values in all the fields are set to a new value. Here the def
 Parameters:
 
 **override** - true to override all values, false otherwise.
+
+### overrideFinals
+By default all final values in all the fields are not touched. Here you can force to override them, useful for Kotlin data classes.
